@@ -19,7 +19,13 @@ Interactive 60fps 3D digital twin featuring Dhaka MRT Line 6, intercity rail cor
 
 </div>
 
-> **Note:** Existing screenshots were captured prior to the rename from *DeshPulse 3D* to *Noksha*. Fresh captures reflecting the updated branding can replace these in `docs/screenshots/`.
+> **Simulation Disclaimer:** **Noksha is a simulation, not a live tracking service.** Road traffic flow, vehicle positions, congestion levels, and travel ETAs are simulated using modeled 24-hour Dhaka speed curves and chokepoints—there is no real-time live traffic or GPS telemetry feed.
+>
+> **What is grounded in real data:**
+> - **Maps & geometry:** Real-world Bangladesh geography, roads, rail paths, and 3D buildings via OpenFreeMap / OpenStreetMap (with routing and geocoding via OSRM and Nominatim).
+> - **Transit schedules:** Dhaka MRT Line 6 and Bangladesh Railway intercity timetables are based on published/reference schedules and routes (shown as scheduled simulation, not live delays or real-time vehicle positions).
+>
+> *Note: Existing screenshots were captured prior to the rename from DeshPulse 3D to Noksha. Fresh captures reflecting the updated branding can replace these in `docs/screenshots/`.*
 
 ---
 
