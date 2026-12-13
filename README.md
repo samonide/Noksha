@@ -16,7 +16,7 @@ Interactive 60fps 3D digital twin featuring Dhaka MRT Line 6, intercity rail cor
 
 <br />
 
-![Noksha — Dhaka MRT Line 6 Obsidian View](docs/screenshots/hero-dhaka-obsidian.jpg)
+![Noksha — Dhaka MRT Line 6 Obsidian View](docs/screenshots/hero-dhaka-obsidian.png)
 
 </div>
 
@@ -25,8 +25,6 @@ Interactive 60fps 3D digital twin featuring Dhaka MRT Line 6, intercity rail cor
 > **What is grounded in real data:**
 > - **Maps & geometry:** Real-world Bangladesh geography, roads, rail paths, and 3D buildings via OpenFreeMap / OpenStreetMap (with routing and geocoding via OSRM and Nominatim).
 > - **Transit schedules:** Dhaka MRT Line 6 and Bangladesh Railway intercity timetables are based on published/reference schedules and routes (shown as scheduled simulation, not live delays or real-time vehicle positions).
->
-> *Note: Existing screenshots were captured prior to the rename from DeshPulse 3D to Noksha. Fresh captures reflecting the updated branding can replace these in `docs/screenshots/`.*
 
 ---
 
@@ -45,34 +43,34 @@ Interactive 60fps 3D digital twin featuring Dhaka MRT Line 6, intercity rail cor
 ## Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/dhaka-metro-4k-poster.jpg" alt="Dhaka Metro 4K Poster Export" width="100%" />
+  <img src="docs/screenshots/dhaka-2033-full-mrt.png" alt="Noksha — 2033 Full MRT Master Plan in Obsidian Night" width="100%" />
   <br />
-  <sub><b>4K Poster Export</b> — Framed architectural snapshot stamped with BST time, congestion status, active layers, and coordinates.</sub>
+  <sub><b>2033 Full MRT Master Plan (Obsidian Night)</b> — All planned Dhaka metro corridors running simultaneously across 3D extruded buildings and live rush-hour road arteries.</sub>
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/full-bangladesh-network.jpg" alt="Full Bangladesh Transport Network" width="100%" />
+      <img src="docs/screenshots/full-bangladesh-network.png" alt="Full Bangladesh Transport Network" width="100%" />
       <br />
-      <sub><b>Nationwide Network</b> — Intercity rail, inland waterways, Padma &amp; Jamuna bridges, Karnaphuli Tunnel, and Cox's Bazar corridor.</sub>
+      <sub><b>Nationwide Network</b> — Masked Bangladesh border with N1–N8 national highways, Padma &amp; Jamuna bridges, intercity rail, and city hubs.</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/trip-simulation-drawer.jpg" alt="Trip Simulation Drawer" width="100%" />
+      <img src="docs/screenshots/tactical-blueprint-mode.png" alt="Tactical Blueprint Mode" width="100%" />
       <br />
-      <sub><b>Trip Simulator</b> — Road vs. MRT-6 comparison, rush hour vs. night ETAs, and active bottleneck delays.</sub>
+      <sub><b>Tactical Blueprint Mode</b> — High-contrast architectural blueprint styling over 3D Dhaka with 2033 MRT lines highlighted.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/daylight-chase-cam.jpg" alt="Daylight Mode with Chase-Cam and Layers" width="100%" />
+      <img src="docs/screenshots/daylight-layers-mode.png" alt="Daylight Alabaster Mode and Network Layers" width="100%" />
       <br />
-      <sub><b>Daylight Mode &amp; Layers</b> — Track intercity trains like <i>Suborno Express</i> with live speed telemetry and toggleable network layers.</sub>
+      <sub><b>Daylight Alabaster &amp; Layers</b> — Crisp daylight map theme with toggleable Dhaka Traffic, Highways (N1–N8), BD Railways, MRT, and 3D Buildings layers.</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="docs/screenshots/station-departures.jpg" alt="Sylhet Station BST Departures Popover" width="100%" />
+      <img src="docs/screenshots/hero-dhaka-obsidian.png" alt="2026 Live MRT Line 6 View" width="100%" />
       <br />
-      <sub><b>Station Departures</b> — Click any station to view upcoming BST intercity departures and jump into live tracking.</sub>
+      <sub><b>2026 Live Mode</b> — Current operational MRT Line 6 corridor alongside live simulated Dhaka road traffic and BST timeline scrubber.</sub>
     </td>
   </tr>
 </table>
