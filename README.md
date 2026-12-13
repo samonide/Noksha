@@ -12,6 +12,7 @@ Interactive 60fps 3D digital twin featuring Dhaka MRT Line 6, intercity rail cor
 ![deck.gl](https://img.shields.io/badge/deck.gl-9-00ADEF?style=flat-square)
 ![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-6-396CB2?style=flat-square)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-22C55E?style=flat-square&logo=githubpages&logoColor=white)](https://samonide.github.io/Noksha/)
 
 <br />
 
