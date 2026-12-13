@@ -1,0 +1,6 @@
+{
+  "name": "Noksha",
+  "description": "Cinematic 60fps 3D living transport & traffic simulation of Bangladesh featuring Dhaka MRT Line 6, intercity rail corridors, river launches, and dynamic 24-hour rush-hour traffic physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
